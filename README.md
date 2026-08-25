@@ -63,12 +63,16 @@ sign inversion** (a real, expected property of fixed-boundary reflection),
 passes through itself, and reforms into an inverted triangle — matching
 textbook 1D wave behavior.
 
+![Wave Snapshots](figures/wave_snapshots.png)
+
 `figures/wave_spacetime.png` shows the same simulation as a single
 space-time heatmap: the diamond/X pattern directly visualizes the wave
 characteristics (lines of constant phase) splitting from the initial
 pulse, reflecting off both boundaries (visible as the color flip from
 blue to red), and reconverging — the entire simulation's behavior visible
 in one image rather than requiring many snapshots.
+
+![Wave Spacetime](figures/wave_spacetime.png)
 
 ## The damage extension: design and results
 
@@ -116,6 +120,8 @@ region reflects the reduced wave speed there, and the path visibly splits
 into two distinct trajectories at the boundary — both effects being
 independent visual confirmation that the simulated physics matches theory.
 
+![Damge Spacetime](figures/damage_spacetime.png)
+
 **Resolution check**: built at N=100 (≈10 grid points inside the 10%-wide
 damaged region) without pre-emptively scaling up, per the "start small,
 scale only if evidence demands it" approach used throughout this project.
@@ -162,11 +168,3 @@ project form one coherent research thread, viewed from two angles:
   underlying physical change eventually shows up as shifts in a
   structure's overall modal frequencies, and how to detect those shifts
   reliably despite environmental noise.
-
-## Possible further extensions (not built)
-- Vary damage severity (different c_damaged values) and quantify how
-  reflected amplitude scales with severity — would turn the current
-  single-case demonstration into a proper severity-response curve.
-- Compare this classical finite-difference approach against a
-  physics-informed neural network (PINN) solving the same problem.
-- Extend to 2D (membrane/plate) wave propagation.
