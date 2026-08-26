@@ -14,13 +14,6 @@ natural extension, not built here would be the inverse problem:
 inferring an *unknown* damage location and severity from reflected-wave
 arrival time and amplitude.
 
-## Status
-- **Core 1D wave equation solver** — complete, built from first
-  principles, verified against expected physics.
-- **Damage extension** (spatially-varying wave speed, representing a
-  locally damaged region) — complete, built from first principles,
-  reflection/transmission quantified numerically.
-
 ## The physics
 A vibrating 1D medium (string, rod) obeys the wave equation:
 $$\frac{\partial^2 u}{\partial t^2} = c^2 \frac{\partial^2 u}{\partial x^2}$$
